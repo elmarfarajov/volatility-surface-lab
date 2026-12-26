@@ -39,7 +39,7 @@ Changelog = "https://github.com/elmarfarajov/volatility-surface-lab/blob/main/CH
 
 [project.optional-dependencies]
 app = ["streamlit>=1.36"]
-dev = ["build>=1.2", "twine>=5.0", "pytest>=8.0", "pytest-cov>=5.0", "ruff==0.16.8", "mypy>=1.10", "hypothesis>=6.100", "mpmath>=1.3", "QuantLib>=1.34", "py_lets_be_rational>=1.1"]
+dev = ["build>=1.2", "twine>=5.0", "pytest>=8.0", "pytest-cov>=5.0", "ruff==0.17.8", "mypy>=1.10", "hypothesis>=6.100", "mpmath>=1.3", "QuantLib>=1.34", "py_lets_be_rational>=1.1"]
 
 [project.scripts]
 volsurf = "volsurf.cli:main"
